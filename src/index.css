@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background-color: #ffffff;
+    color: #212529;
+  }
+}
+
+.leaflet-container {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
+  z-index: 1;
+}
+
+.lod-popup-card {
+  font-size: 13px;
+  line-height: 1.4;
+  color: #212529;
+  min-width: 220px;
+  max-width: 300px;
+}
+
+.lod-popup-body {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.lod-popup-info {
+  min-width: 0;
+  flex: 1;
+}
+
+.lod-popup-card strong.lod-author-name {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 3px;
+  color: #212529;
+}
+
+.lod-popup-meta {
+  font-size: 12px;
+  color: #495057;
+  margin-bottom: 2px;
+}
+
+.lod-popup-bnf {
+  font-family: SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  font-size: 11px;
+  color: #495057;
+  margin-top: 2px;
+}
+
+.lod-popup-alt {
+  font-size: 11.5px;
+  color: #6c757d;
+  font-style: italic;
+  margin-top: 2px;
+}
+
+.lod-popup-portrait {
+  display: block;
+  width: 64px;
+  height: 82px;
+  object-fit: cover;
+  object-position: top;
+  flex-shrink: 0;
+  border-radius: 3px;
+  border: 1px solid #dee2e6;
+  background: #f8f9fa;
+}
+
+.lod-popup-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+  padding-top: 6px;
+  border-top: 1px solid #dee2e6;
+  font-size: 12px;
+}
+
+.lod-popup-links a {
+  color: #007bff !important;
+  text-decoration: none;
+}
+
+.lod-popup-links a:hover {
+  text-decoration: underline;
+}
+
+pre.sparql-code {
+  font-family: SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  font-size: 12.5px;
+  line-height: 1.5;
+  background-color: #f8f9fa;
+  border: 1px solid #dee2e6;
+  border-radius: 4px;
+  padding: 14px;
+  color: #212529;
+  overflow-x: auto;
+  margin-bottom: 0;
+}
